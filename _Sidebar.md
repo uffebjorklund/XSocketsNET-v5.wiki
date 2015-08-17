@@ -1,3 +1,3 @@
 ### [About XSockets.NET](...)
 
-### [Setup](XSocketsSetup)
+### [Setup](https://github.com/uffebjorklund/XSocketsNET-v5/wiki-setup)
