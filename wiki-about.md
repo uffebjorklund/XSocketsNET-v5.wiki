@@ -1,40 +1,40 @@
-XSockets Docs
+### Outline
 
-Setup
+#### Setup
 	- Self-hosted
 	- Owin
 	- Web-host
 	- Azure Worker Role
 	- Virtual directory
 
-Basic explanation
+#### Basic explanation
 	- How it works
 	- What is a controller
 	- What is a protocol
 	- What should we explain?
 
-License
+#### License
 	- Get a license
 	- Configure the license
 		- Include in project root
 		- Path on disk
 
-The Plugin Framework
+#### The Plugin Framework
 	- Understanding the framework
 	- Adding custom plugins
 
-Configuration
+#### Configuration
 	- Default
 	- Custom configuration 			
 		- Public + Private Endpoints
 		- Certificate
 		- Multiple endpoints
 
-Logging
+#### Logging
 	- Configuration (serilog)
 	- Custom logger 
 
-Protocols
+#### Protocols
 	- WebSockets
 	- Native WebSockets
 	- MQTT
@@ -42,22 +42,22 @@ Protocols
 	- Putty
 	- Custom
 
-Scaling
+#### Scaling
 	- Default
 	- Azure Service Bus
 	- Custom
 
-Reliable Messaging
+#### Reliable Messaging
 	- IOfflineQueue
 
-Simple Messaging
+#### Simple Messaging
 	- Sample
 
-Pub/Sub Messaging
+#### Pub/Sub Messaging
 	- Sample
 
-RPC/RMI Messaging
+#### RPC/RMI Messaging
 	- Sample
 
-DataSync Messaging
+#### DataSync Messaging
 	- Sample		
